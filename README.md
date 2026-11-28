@@ -1,5 +1,6 @@
 # Optimal Replies in the Flipped Penney-Ante Game
 
+[![Lean · border and odds lemmas](https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies/actions/workflows/lean.yml)
 [![Repository verification](https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies/actions/workflows/verify.yml)
 [![Replay verification](https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies/actions/workflows/replay.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies/actions/workflows/replay.yml)
 [![PDF build](https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies/actions/workflows/pdf.yml)
@@ -20,3 +21,7 @@ The animation compares A = 00110, the eligible but noncandidate reply B = 11000 
 ## Verification
 
 Exhaustive strict domination and overlap-budget replay for n = 3–9, with 259,590 noncandidates at n = 9. The absorbing-chain cross-check covers all 1,288 distinct ordered pairs for n = 3–5. The headline result has an analytic proof. Run \`python3 verification/src/replay.py\` for the finite checks. [Expected output](verification/logs/replay.txt) · [Reproducibility](REPRODUCIBILITY.md) · [Citation](CITATION.cff)
+
+## Lean verification
+
+For every nonempty word over any alphabet, a border one letter shorter than the word forces every letter to be the same. Given the overlap budget and the strict zero-overlap bound, the second lemma proves the strict odds comparison after clearing denominators. The manuscript proves the remaining case analysis establishing that budget for every eligible noncandidate and connects overlaps to the game probabilities. [Lean source and replay](formalization/README.md)

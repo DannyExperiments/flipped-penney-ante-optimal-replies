@@ -3,6 +3,7 @@
 The checksum ledger inventories the following release files.
 
 - `.gitattributes`
+- `.github/workflows/lean.yml`
 - `.github/workflows/pdf.yml`
 - `.github/workflows/replay.yml`
 - `.github/workflows/verify.yml`
@@ -22,6 +23,7 @@ The checksum ledger inventories the following release files.
 - `STATUS.md`
 - `audits/public_safe_reports/LITERATURE_AUDIT.md`
 - `audits/public_safe_reports/MATHEMATICAL_AUDIT.md`
+- `formalization/Q2598Overlap.lean`
 - `formalization/README.md`
 - `paper/BUILD.md`
 - `paper/CHANGELOG_FROM_CANONICAL.md`
