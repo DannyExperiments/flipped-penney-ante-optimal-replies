@@ -1,0 +1,68 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{9}{8}{8}
+\DeclareMathSizes{8}{8}{8}{8}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\raggedbottom
+\emergencystretch=2em
+\title{Optimal Replies in the Flipped Penney-Ante Game}
+\begin{document}
+\begin{abstract}
+In the flipped fair-coin Penney-Ante game, the winner is the player whose word has yet to appear when the other word first occurs. We prove that every optimal reply to a binary word $a_1\cdots a_n$ is constant or extends the suffix $a_2\cdots a_n$ by one bit. Every legal reply outside those four possibilities is strictly dominated by the constant word in the bit opposite $a_1$. This proves Conjecture 7.3 of Phillips and Hildebrand.
+\end{abstract}
+\maketitle
+
+\section{The four replies}
+Fix $n\ge3$. Player I chooses $A=a_1\cdots a_n\in\{0,1\}^n$ and Player II chooses a distinct binary word $B$ of length $n$. The players toss independent fair coins until either word occurs as a contiguous block. In the flipped game the owner of the word yet to appear wins. Phillips and Hildebrand \cite[Conjecture 7.3 and (7.6), p.~25]{ph} gave four candidates for the optimal reply to a fixed $A$.
+
+\begin{theorem}
+Every maximizing legal $B$ lies in
+\[
+ \{0^n,1^n,a_2\cdots a_n0,a_2\cdots a_n1\}\setminus\{A\}.
+\]
+More precisely, each other legal reply is strictly dominated by the constant word in the bit opposite $a_1$.
+\end{theorem}
+
+\section{Comparison with a constant word}
+Write $C(X,Y)$ for the sum of $2^k$ over positive lengths $k$ at which a suffix of $X$ equals a prefix of $Y$. This doubles the convention in \cite{ph}. By Conway's formula \cite[Proposition 2.3]{ph}, the odds in favor of Player II winning the flipped game are
+\[
+ R(B)=\frac{C(B,B)-C(B,A)}{C(A,A)-C(A,B)}.
+\]
+The denominator is positive for distinct equal-length words because $C(A,A)\ge 2^n$ while $C(A,B)\le2^n-2$. Maximizing the odds is equivalent to maximizing the win probability.
+
+Let $N=2^n$, $X=C(A,A)$, and let $B_*$ be the constant word in the bit opposite $a_1$. Then $C(B_*,B_*)=2N-2$ and $C(B_*,A)=0$, so $R(B_*)\ge(2N-2)/X$. For a legal $B$ outside the four candidates, $B$ is nonconstant and has no overlap from $A$ of length $n-1$ or $n$. Put $b=C(B,B)-N$ and $e=C(A,B)$. Then $R(B)\le (N+b)/(X-e)$.
+We show below that $b+2e\le N-2$. Given this bound,
+\[
+ (2N-2)(X-e)-X(N+b)
+ = X(N-2-b)-(2N-2)e\ \ge\ 2e,
+\]
+where $X\ge N$. If $e>0$ this is strictly positive. If $e=0$, nonconstancy excludes the length $n-1$ border, so $b\le N/2-2<N-2$ and the displayed difference is still positive. Both denominator factors are positive, proving strict domination.
+
+\newpage
+\section{The overlap budget}
+A proper border is a common prefix and suffix shorter than the entire word. Since $B$ has no border of length $n-1$, we have $b\le N/2-2$. If there is no overlap of length $n-2$ from $A$ to $B$, then $e\le N/4-2$ and $b+2e\le N-6$. At $n=3$ the empty overlap sum is zero.
+
+Suppose there is an overlap of length $n-2$, with word $W$ common to the end of $A$ and start of $B$. If $W$ is constant, then all lengths $1,\ldots,n-2$ match and $e=N/2-2$. Because $B$ is nonconstant and starts with $W$, a constant suffix in the bit of $W$ has length at most one. All borders of $B$ of lengths at most $n-2$ would need to be constant in that bit, so $b\le2$ and $b+2e\le N-2$.
+
+It remains to consider nonconstant $W$, which requires $n\ge4$. Shorter overlaps from $A$ to $B$ are precisely proper borders of $W$. An overlap of length $n-3$ would be a border of $W$ of length $|W|-1$, forcing $W$ constant. Consequently $e\le N/4+N/8-2$. When $B$ has no border of length $n-2$, we have $b\le N/4-2$, and $b+2e\le N-6$. When $B$ does have a border of length $n-2$, it has period two and is alternating. Its prefix $W$ is also alternating. The proper border lengths of $B$ and the overlap lengths from $A$ to $B$ are then the same, namely $n-2,n-4,\ldots,r$, where $r\in\{1,2\}$ is the last positive length. Therefore
+\[
+ b=e=\sum_{j=n-2,n-4,\ldots,r}2^j=\frac{N-2^r}{3}.
+\]
+Thus $b+2e=N-2^r\le N-2$, which completes the proof.
+
+\section{An example and comparison}
+Take $A=00110$ and $B=11000$. The length-three overlap is $W=110$. The word $B$ has no proper border, so $b=0$, $e=8$, and $N=32$. The flipped odds are $26/26$. The constant reply $11111$ has flipped odds $62/34$, so it strictly dominates this noncandidate.
+
+Phillips and Hildebrand \cite[Theorem 4]{ph} characterized the flipped first player's minimax choice. The present theorem concerns all optimal second replies after an arbitrary fixed first choice. The ordinary-game response theorem of \cite{go,felix} uses the opposite objective, and the later pairwise formula in \cite{miller} evaluates fixed pairs. The finite replay accompanying this paper checks strict domination and the overlap budget for small words.
+
+\paragraph{Research disclosure.}
+The discovery project attributes the candidate to ChatGPT Astra 6.2 (OpenAI).
+ChatGPT Astra 6.2 in Codex reviewed the mathematics, GPT-6.2 Sol checked the primary literature, and OpenAI Codex prepared the manuscript and replay.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

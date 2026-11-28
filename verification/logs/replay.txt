@@ -1,0 +1,8 @@
+1288 ordered pairs cross-checked with exact absorbing chains
+n=3: 30 legal noncandidates, all strictly dominated
+n=4: 182 legal noncandidates, all strictly dominated
+n=5: 870 legal noncandidates, all strictly dominated
+n=6: 3782 legal noncandidates, all strictly dominated
+n=7: 15750 legal noncandidates, all strictly dominated
+n=8: 64262 legal noncandidates, all strictly dominated
+n=9: 259590 legal noncandidates, all strictly dominated

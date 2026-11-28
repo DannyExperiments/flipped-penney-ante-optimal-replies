@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the archived version of this mathematical result."
+type: software
+title: "Optimal Replies in the Flipped Penney-Ante Game"
+authors:
+  - name: "DannyExperiments"
+version: "1.0.0"
+repository-code: "https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies"
+doi: "10.5281/zenodo.24624858"
+date-released: "2026-11-28"
+keywords:
+  - "Penney-Ante"
+  - "Conway correlation"
+  - "word overlaps"
+  - "fair coin tosses"
+  - "flipped Penney-Ante"
+  - "optimal response"
+  - "strict domination"

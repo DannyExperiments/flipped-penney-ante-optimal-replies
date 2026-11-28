@@ -1,0 +1,21 @@
+{
+  "title": "Optimal Replies in the Flipped Penney-Ante Game",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "DannyExperiments"
+    }
+  ],
+  "keywords": [
+    "Penney-Ante",
+    "Conway correlation",
+    "word overlaps",
+    "fair coin tosses",
+    "flipped Penney-Ante",
+    "optimal response",
+    "strict domination"
+  ],
+  "description": "Every optimal legal reply to a fixed binary first word in the flipped game is constant or appends one bit to the length-(n−1) suffix of the first word. Every other legal reply is strictly dominated by the constant in the opposite bit to the first bit of the first word.\n\nThe animation compares A = 00110, the eligible but noncandidate reply B = 11000 and the constant reply 11111. The shared length-three block 110 contributes e = 8. The flipped odds are 1 for B and 31/17 for 11111. The proof bounds b + 2e by 2ⁿ−2 using the longest possible overlap, which makes the comparison strict for every noncandidate.\n\nPhillips and Hildebrand posed the precise question in Section 7 of their 2021 paper. Classical Conway correlation formulas provide the odds. Phillips and Hildebrand characterized first-player minimax strategies. The contribution for the flipped second player is the direct strict comparison against one constant reply for all noncandidates.\n\nExhaustive strict domination and overlap-budget replay for n = 3–9, with 259,590 noncandidates at n = 9. The absorbing-chain cross-check covers all 1,288 distinct ordered pairs for n = 3–5.\n\nThe proof uses fair independent tosses and distinct equal-length binary words. The analytic proof is independent of finite corroboration. No Lean formalization was attempted. Internally reviewed, not peer reviewed. The bounded literature comparison found no matching resolution in the sources examined.\n\nThe discovery project attributes the candidate to ChatGPT Astra 6.2 (OpenAI). ChatGPT Astra 6.2 in Codex reviewed the mathematics. GPT-6.2 Sol checked the primary literature. OpenAI Codex prepared the manuscript, independent replay and illustrated guide. DannyExperiments is the citation identity.\n\nArchived version v1.0.0. Source repository https://github.com/DannyExperiments/flipped-penney-ante-optimal-replies. The six files are the paper, LaTeX source, bibliography, citation metadata, checksum ledger and complete replayable public evidence ZIP."
+}
